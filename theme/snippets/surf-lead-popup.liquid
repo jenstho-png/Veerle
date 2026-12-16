@@ -35,7 +35,7 @@
             <input class="tt-pop__veld" id="SurfPopupEmail" type="email" name="contact[email]" autocomplete="email" placeholder="jouw@email.nl" required>
             <button type="submit" class="tt-knop tt-knop--vol"><span>{{ settings.surf_popup_button }}</span></button>
             {%- if form.errors -%}<p class="tt-pop__fout">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>{%- endif -%}
-            <p class="tt-pop__klein">Geen spam. Uitschrijven kan altijd met één klik.</p>
+            <p class="tt-pop__klein">Je kunt je altijd weer uitschrijven.</p>
             <button type="button" class="tt-pop__nee" data-surf-popup-close>{{ settings.surf_popup_nee }}</button>
           {%- endif -%}
         {%- endform -%}

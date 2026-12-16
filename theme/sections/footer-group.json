@@ -6,7 +6,8 @@
       "type": "surf-footer",
       "settings": {
         "show_word": false,
-        "text": "Tide Tode is een surfmerk voor de weg naar zee. De draagtas voor je board, kleding en surfgear. Van surfers, voor surfers."
+        "text": "Tide Tode maakt draagtassen voor je surfboard, en kleding en gear voor op het strand. Door surfers, voor surfers.",
+        "brief_text": "Een paar mails per seizoen met nieuwe prints en verhalen van onderweg."
       },
       "blocks": {
         "menu-1": {

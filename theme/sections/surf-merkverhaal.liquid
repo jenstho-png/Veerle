@@ -3,7 +3,7 @@
     <div class="surf-merkverhaal__grid">
       <div class="surf-merkverhaal__maan mk-in mk-in--zoom">{% render 'tt-logo', variant: 'maan' %}</div>
       <div class="surf-merkverhaal__tekst mk-in mk-na-1">
-        {%- if section.settings.eyebrow != blank -%}<p class="surf-eyebrow">{% render 'tt-logo', variant: 'golfje' %}{{ section.settings.eyebrow }}</p>{%- endif -%}
+        
         {%- render 'surf-headline', text: section.settings.heading, tag: 'h2' -%}
         <div class="rte surf-lead">{{ section.settings.text }}</div>
         <ol class="surf-merkverhaal__punten">

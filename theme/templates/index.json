@@ -10,7 +10,8 @@
         "btn_label": "Shop",
         "btn_link": "/collections/all",
         "link_label": "",
-        "btn_tas": true
+        "btn_tas": true,
+        "heading": "Je board over je schouder,|je handen vrij."
       }
     },
     "zo": {
@@ -35,7 +36,7 @@
           "settings": {
             "ill": "golf",
             "titel": "Hang hem over je schouder",
-            "tekst": "De brede schouderband draagt het gewicht. Je handen zijn vrij voor je stuur, je spullen of een rots om je aan vast te houden.",
+            "tekst": "De brede band draagt het gewicht. Zo heb je je handen vrij voor je stuur of je spullen.",
             "fallback": "tt-foto-stap-2",
             "filename": "tide-tode-stap-2.jpg",
             "alt": "Het geweven label en de schouderband van de draagtas"
@@ -146,9 +147,8 @@
       ],
       "settings": {
         "bg": "creme",
-        "label": "Tide Tode",
-        "heading": "Meer dan|een *tas*",
-        "text": "We maken weinig, en dat goed. Stevige stof, sterke naden en katoen dat jaren meegaat. Gaat er toch iets stuk, dan repareren we het.",
+        "heading": "Ook *kleding*|en gear",
+        "text": "Naast de draagtas maken we shirts, truien, wax en karabijnhaken. Gaat er iets stuk, dan repareren we het.",
         "btn1_label": "Alle artikelen",
         "btn1_link": "/collections/all",
         "btn2_label": "",
@@ -201,7 +201,7 @@
       "settings": {
         "link": "/pages/duurzaamheid",
         "heading": "Gemaakt om|*lang* mee te gaan",
-        "text": "Klein merk, eerlijke keuzes."
+        "text": "Wat we doen om onze spullen lang mee te laten gaan."
       },
       "blocks": {
         "punt-1": {
@@ -219,7 +219,7 @@
             "icoon": "tij",
             "kleur": "rose",
             "titel": "We repareren",
-            "tekst": "Stuk? Wij maken hem heel."
+            "tekst": "Gaat er iets stuk, dan maken we het heel."
           }
         },
         "punt-3": {
@@ -228,7 +228,7 @@
             "icoon": "golfjes",
             "kleur": "zand",
             "titel": "Geen plastic",
-            "tekst": "Karton en papier, meer niet."
+            "tekst": "We versturen in karton en papier."
           }
         },
         "punt-4": {
@@ -236,8 +236,8 @@
           "settings": {
             "icoon": "schelp",
             "kleur": "baby",
-            "titel": "Drie dingen mee",
-            "tekst": "Na het surfen: drie stuks afval mee."
+            "titel": "Drie stuks afval mee",
+            "tekst": "Neem na het surfen drie stukjes afval mee van het strand."
           }
         }
       },

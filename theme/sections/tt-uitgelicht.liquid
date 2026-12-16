@@ -19,7 +19,7 @@
       {%- if section.settings.text != blank -%}<p class="tt-uit__pitch tt-in">{{ section.settings.text }}</p>{%- endif -%}
       {%- if section.blocks.size > 0 -%}
         {%- assign eerste = section.blocks.first -%}
-        <p class="tt-uit__nu tt-in" aria-live="polite"><span data-tt-uit-nr>01</span><b data-tt-uit-naam>{{ eerste.settings.naam }}</b></p>
+        <p class="tt-uit__nu tt-in" aria-live="polite"><b data-tt-uit-naam>{{ eerste.settings.naam }}</b></p>
         <ul class="tt-uit__ontwerpen tt-in" role="list">
           {%- liquid
             assign toon = section.blocks.size

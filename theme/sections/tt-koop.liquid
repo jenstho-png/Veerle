@@ -126,7 +126,7 @@
     </div>
     <div class="tt-koop__info">
       <div class="tt-koop__plak">
-        {%- if p.type != blank -%}<p class="tt-koop__label tt-in">{{ p.type }}</p>{%- elsif section.settings.label != blank -%}<p class="tt-koop__label tt-in">{{ section.settings.label }}</p>{%- endif -%}
+        
         {%- if pdp -%}
           {%- assign titel_kop = p.title | escape -%}
           {%- render 'tt-kop', text: titel_kop, tag: 'h1', class: 'tt-kop--m' -%}

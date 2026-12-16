@@ -2,7 +2,7 @@
 <section class="tt tt-contact tt-bg--{{ section.settings.bg }}{% unless section.settings.gegevens %} tt-contact--smal{% endunless %}" id="contact">
   <div class="tt-wrap">
     <header class="tt-contact__kop">
-      {%- if section.settings.label != blank -%}<p class="tt-col__label tt-in">{{ section.settings.label }}</p>{%- endif -%}
+      
       {%- if section.settings.h1 -%}
         {%- assign titel = section.settings.heading | default: page.title -%}
         {%- render 'tt-kop', text: titel, tag: 'h1', class: 'tt-kop--l' -%}
@@ -61,7 +61,7 @@
           {%- if settings.tt_telefoon != blank -%}
             <li class="tt-in"><a class="tt-contact__weg" href="tel:{{ settings.tt_telefoon | remove: ' ' }}">
               <span class="tt-contact__wegicoon tt-contact__wegicoon--rose">{% render 'tt-icoon', icoon: 'schelp' %}</span>
-              <span><span class="tt-contact__weglabel">Bel of app</span><span class="tt-contact__wegwaarde">{{ settings.tt_telefoon }}</span></span>
+              <span><span class="tt-contact__weglabel">App ons</span><span class="tt-contact__wegwaarde">{{ settings.tt_telefoon }}</span></span>
             </a></li>
           {%- endif -%}
           {%- if settings.social_instagram_link != blank -%}

@@ -1,7 +1,7 @@
 <section class="tt tt-cols tt-bg--{{ section.settings.bg }}">
   <div class="tt-wrap">
     <header class="tt-cols__kop">
-      {%- if section.settings.label != blank -%}<p class="tt-col__label tt-in">{{ section.settings.label }}</p>{%- endif -%}
+      
       {%- render 'tt-kop', text: section.settings.heading, tag: 'h1', class: 'tt-kop--l' -%}
       {%- if section.settings.text != blank -%}<p class="tt-lead tt-in">{{ section.settings.text }}</p>{%- endif -%}
     </header>

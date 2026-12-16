@@ -3,7 +3,6 @@
     "herroepen": {
       "type": "tt-contact",
       "settings": {
-        "label": "Herroepen",
         "h1": true,
         "heading": "Bestelling|herroepen",
         "text": "Je hebt 14 dagen bedenktijd nadat je je bestelling hebt ontvangen. Wil je je bestelling of een deel ervan herroepen? Vul dit formulier in. Je krijgt binnen één werkdag een bevestiging per e-mail.",

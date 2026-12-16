@@ -6,7 +6,7 @@
         "pagina": true,
         "poster": false,
         "kaart": false,
-        "heading": "Duurzaam,|eerlijk gezegd",
+        "heading": "Zo maken|we het",
         "text": "Wat we doen om de tas en de kleding lang mee te laten gaan. En wat jij na het surfen op het strand kunt doen.",
         "btn_label": "Bekijk de shop",
         "link_label": "Wat we nu doen",
@@ -20,10 +20,9 @@
       "type": "tt-duurzaam",
       "settings": {
         "bg": "papier",
-        "label": "Hoe we het maken",
         "heading": "Wat we nu|*al* doen",
-        "text": "Geen keurmerken en geen grote cijfers. Gewoon de keuzes die we maken bij het ontwerpen, maken en versturen.",
-        "noot": "Eerlijk is eerlijk: we zijn een jong merk. We hebben nog geen keurmerken en we noemen geen cijfers die we niet kunnen onderbouwen. Kunnen we iets beter doen, dan passen we het aan en zetten we het hier.",
+        "text": "Dit zijn de keuzes die we maken bij het ontwerpen, maken en versturen.",
+        "noot": "We zijn een jong merk en hebben nog geen keurmerken. We noemen alleen wat we echt doen. Kan iets beter, dan passen we het aan en zetten we het hier.",
         "link_label": ""
       },
       "blocks": {

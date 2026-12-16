@@ -22,7 +22,7 @@
 <section class="tt tt-col tt-bg--{{ section.settings.bg }}">
   <header class="tt-wrap tt-col__held{% if section.settings.beeld %} tt-col__held--beeld{% endif %}">
     <div class="tt-col__tekst">
-      <p class="tt-col__label tt-in">{{ section.settings.label }}</p>
+      
       {%- assign titel = collection.title | escape -%}
       {%- render 'tt-kop', text: titel, tag: 'h1', class: 'tt-kop--l' -%}
       {%- if intro != blank -%}<div class="tt-col__intro tt-in">{{ intro }}</div>{%- endif -%}
