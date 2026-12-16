@@ -206,7 +206,7 @@
           "type": "stap",
           "settings": {
             "titel": "Hang hem over je schouder",
-            "tekst": "De brede schouderband draagt het gewicht. Je handen zijn vrij voor je stuur, je spullen of een rots om je aan vast te houden.",
+            "tekst": "De brede band draagt het gewicht. Zo heb je je handen vrij voor je stuur of je spullen.",
             "fallback": "tt-foto-stap-2",
             "filename": "tide-tode-stap-2.jpg",
             "alt": "Het geweven label en de schouderband van de draagtas",
